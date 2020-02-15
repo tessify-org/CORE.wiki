@@ -46,6 +46,8 @@ git commit -m "Loaded in the Core package as a submodule"
 10. Done!
 
 ### Sources
+
 This guide was derived from the following sources:
-[Stackoverflow](https://stackoverflow.com/questions/12514197/convert-a-git-folder-to-a-submodule-retrospectively)
-[GitHub Blog](https://github.blog/2016-02-01-working-with-submodules/)
+
+- [Stackoverflow](https://stackoverflow.com/questions/12514197/convert-a-git-folder-to-a-submodule-retrospectively)
+- [GitHub Blog](https://github.blog/2016-02-01-working-with-submodules/)
