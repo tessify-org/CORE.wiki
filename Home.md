@@ -1,4 +1,4 @@
-# Tessify Core Wiki
+# Tessify CORE Wiki
 
 Welcome to the CORE wiki!
 
