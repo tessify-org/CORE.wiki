@@ -1,4 +1,4 @@
-# Converting a directory to a submodule
+## Introduction
 
 Most of the time you'll start development of a package within an existing Laravel application. Eventually the time will come that it should be published or you want to track progress on it in a separate repository. This is a short guide on how make that happen.
 
@@ -43,7 +43,11 @@ git commit -m "Removed package from tracking in prep for submodule"
 git submodule add git@github.com:tessify-org/CORE.git packages/Tessify/Core
 git commit -m "Loaded in the Core package as a submodule"
 ```
-10. Done!
+10. Run the following command to ensure you have the latest version of the submodule (according to the docs):
+```
+git submodule update --init --recursive
+```
+11. Done!
 
 ### Sources
 
