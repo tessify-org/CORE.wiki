@@ -1,4 +1,4 @@
-# Common Errors
+## Introduction
 
 This page is dedicated to common Laravel or application specific errors that can occur and their solutions.
 
