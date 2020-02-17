@@ -83,10 +83,11 @@ So with this is mind; you need to make sure you run all ```composer``` and ```ph
 
 0. ```cd D:/Code/Websites``` *(Change to wherever you're storing the code)*
 1. ```git clone https://github.com/tessify-org/CORE-PoC.git CORE```
-2. ```cd CORE```
-3. ```composer install```
-4. ```cp .env.example .env```
-5. ```nano .env``` and set the following values:
+2. SSH into your vagrant instance ```vagrant ssh```
+3. ```cd CORE```
+4. ```composer install```
+5. ```cp .env.example .env```
+6. ```nano .env``` and set the following values:
 ```
 APP_NAME=CORE
 APP_URL=http://core.test
@@ -94,7 +95,6 @@ DB_DATABASE=core
 DB_USERNAME=homestead
 DB_PASSWORD=secret
 ```
-6. SSH into your vagrant instance ```vagrant ssh```
 7. ```cd websites/CORE```
 8. ```php artisan migrate```
 9. ```php artisan db:seed```
@@ -104,7 +104,7 @@ DB_PASSWORD=secret
 Now in your local environment (and not your vagrant machine) run the following commands to build the frontend assets and setup live reloading:
 
 12. ```npm install```
-13. ```npm run watch``` *(you'll have to run this twice the first time*
+13. ```npm run watch``` *(you'll have to run this twice the first time)*
 
 Done! The core website should now be running on core.test and a live-reload version should be available on http://localhost:3000 or whatever port you're proxying on (set this in webpack.mix.js).
 
