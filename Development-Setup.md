@@ -104,7 +104,8 @@ DB_PASSWORD=secret
 Now in your local environment (and not your vagrant machine) run the following commands to build the frontend assets and setup live reloading:
 
 12. ```npm install```
-13. ```npm run watch``` *(you'll have to run this twice the first time)*
+13. Check your ```webpack.mix.js``` file and make sure it reflects the configuration settings you've set in your ```.env file```
+14. ```npm run watch``` *(you'll have to run this twice the first time)*
 
 Done! The core website should now be running on core.test and a live-reload version should be available on http://localhost:3000 or whatever port you're proxying on (set this in webpack.mix.js).
 
