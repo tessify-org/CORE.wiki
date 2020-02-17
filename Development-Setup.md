@@ -84,10 +84,11 @@ So with this is mind; you need to make sure you run all ```composer``` and ```ph
 0. ```cd D:/Code/Websites``` *(Change to wherever you're storing the code)*
 1. ```git clone https://github.com/tessify-org/CORE-PoC.git CORE```
 2. ```cd CORE```
-3. ```npm install```
-4. ```npm run watch``` *(you'll have to run this twice the first time, also best to save this to last)*
-5. ```cp .env.example .env```
-6. ```nano .env``` and set the following values:
+3. ```composer install```
+4. ```npm install```
+5. ```npm run watch``` *(you'll have to run this twice the first time, also best to save this to last)*
+6. ```cp .env.example .env```
+7. ```nano .env``` and set the following values:
 ```
 APP_NAME=CORE
 APP_URL=http://core.test
@@ -95,12 +96,12 @@ DB_DATABASE=core
 DB_USERNAME=homestead
 DB_PASSWORD=secret
 ```
-7. SSH into your vagrant instance ```vagrant ssh```
-8. ```cd websites/CORE```
-7. ```php artisan migrate```
-8. ```php artisan db:seed```
-9. ```php artisan key:generate```
-10. ```php artisan storage:link```
+8. SSH into your vagrant instance ```vagrant ssh```
+9. ```cd websites/CORE```
+10. ```php artisan migrate```
+11. ```php artisan db:seed```
+12. ```php artisan key:generate```
+13. ```php artisan storage:link```
 
 Done! The core website should now be running on core.test and a live-reload version should be available on http://localhost:3000 or whatever port you're proxying on (set this in webpack.mix.js).
 
