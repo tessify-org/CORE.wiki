@@ -16,4 +16,17 @@ sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
 ```
 
+### ERROR04. [RuntimeException] Symlink .... failed! (Protocol error)
+
+Exit vagrant & virtualbox and start a command prompt with Administrator privileges and restart your homestead instance and try again.
+
+### ERROR05. Class 'Tessify\Core\Providers\CoreServiceProvider' not found
+
+Make sure you have included the submodules, (for now Core could be the only one):
+```
+cd packages/Tessify/Core
+git submodule init
+git submodule update
+```
+
 ### More errors & solutions to be added as they are encountered.
