@@ -1,4 +1,4 @@
-# Publishing a package to Packagist
+## Introduction
 
 Before a package you've developed is available to the world through composer you'll have to register it on [Packagist](https://www.packagist.org). Here's how.
 
