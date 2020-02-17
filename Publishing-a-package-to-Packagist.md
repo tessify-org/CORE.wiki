@@ -23,3 +23,27 @@ When you update your package use tags for versioning instead of hardcoding them 
 git tag v1.0.0
 git push origin v1.0.0
 ```
+
+That way composer can track the releases of your package and people can load in specific versions.
+
+## Changing a tag
+
+Just released something and then encountered 2 bugfixes? Instead of dedicating an entire new release to a few bugfixes you can move the tag up to the latest commit by performing the following steps:
+
+1. Delete the tag on any remote using the following command:
+
+```
+git push origin :refs/tags/[tagnamehere]
+```
+
+2. Then force the tag on the latest commit:
+
+```
+git tag -fa [tagnamehere]
+```
+
+3. Finally push your new tag to the repository:
+
+```
+git push origin master --tags
+``
