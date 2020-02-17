@@ -21,11 +21,11 @@ Laravel has written a great guide to setup Homestead on your machine, so head ov
 ### Configuring homestead
 
 1. Open up your ```homestead.yaml``` file
-2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE application. In my case that's ```D:/Code/Websites```, so my ```folders``` entry in the ```homestead.yaml``` file looks like this:
+2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE application. In my case that's ```D:\Code\Websites```, so my ```folders``` entry in the ```homestead.yaml``` file looks like this:
 
 ```
 folders:
-    - map: D:/Code/Websites
+    - map: D:\Code\Websites
       to: /home/vagrant/websites
 ```
 
