@@ -1,4 +1,4 @@
-# Installing the CORE locally
+# Installing the CORE PoC application locally for development
 
 We recommend using Vagrant and Homestead. It is also possible to install all dependencies locally. If that's the case with you these instructions will still apply but you'll be running all commands in the same environment instead of performing certain commands within the Homestead VM.
 
@@ -21,7 +21,7 @@ Laravel has written a great guide to setup Homestead on your machine, so head ov
 ### Configuring homestead
 
 1. Open up your ```homestead.yaml``` file
-2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE application. In my case that's ```D:\Code\Websites```, so my ```folders``` entry in the ```homestead.yaml``` file looks like this:
+2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE PoC application. In my case that's ```D:\Code\Websites```, so my ```folders``` entry in the ```homestead.yaml``` file looks like this:
 
 ```
 folders:
@@ -29,7 +29,7 @@ folders:
       to: /home/vagrant/websites
 ```
 
-3. Next you want to map the specific CORE website to the domain we'll be using for viewing/testing the application. In my case:
+3. Next you want to map the specific CORE PoC website to the domain we'll be using for viewing/testing the application. In my case:
 
 ```
 sites:
@@ -52,7 +52,7 @@ databases:
 192.168.10.10		core.test
 ```
 
-8. That's it. Now it's time to start up homestead
+8. That's it. Now it's time to start up homestead. Make sure your command prompt has admin privileges or you'll have trouble symlinking on Windows later on.
 
 ```
 cd ~/Homestead
