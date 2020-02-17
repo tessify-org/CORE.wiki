@@ -82,7 +82,7 @@ So with this is mind; you need to make sure you run all ```composer``` and ```ph
 ### Setting up the CORE application
 
 0. ```cd D:/Code/Websites``` *(Change to wherever you're storing the code)*
-1. ```git clone https://github.com/tessify-org/CORE-PoC.git CORE-PoC```
+1. ```git clone --recurse-submodules https://github.com/tessify-org/CORE-PoC.git CORE-PoC```
 2. SSH into your vagrant instance with an administrator privileged command prompt using the following command: ```vagrant up && vagrant ssh```
 
 3. ```cd websites/CORE-PoC```
