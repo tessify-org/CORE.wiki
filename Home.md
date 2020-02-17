@@ -11,6 +11,7 @@ Welcome to the CORE wiki!
 ## Development
 
 - [Converting (package) directory to a git submodule](wiki/Converting-a-directory-to-a-submodule)
+- [Publishing a package to Packagist](wiki/Publishing-a-package-to-Packagist)
 
 ## Troubleshooting
 
