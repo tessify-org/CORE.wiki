@@ -18,3 +18,8 @@ Follow the guide available on [Packagist](https://packagist.org/about) to setup 
 ## Make updates
 
 When you update your package use tags for versioning instead of hardcoding them in your composer.json.
+
+```
+git tag v1.0.0
+git push origin v1.0.0
+```
