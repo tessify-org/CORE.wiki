@@ -29,7 +29,7 @@ folders:
       to: /home/vagrant/websites
 ```
 
-3. Next you want to map the specific CORE PoC website to the domain we'll be using for viewing/testing the application. In my case:
+3. Next, you want to map the specific CORE PoC website to the domain we'll be using for viewing/testing the application. In my case:
 
 ```
 sites:
@@ -37,7 +37,7 @@ sites:
       to: /home/vagrant/websites/CORE/public
 ```
 
-4. Next we want to setup a database so homestead will automatically create it for us:
+4. Next, we want to set up a database so homestead will automatically create it for us:
 
 ```
 databases:
@@ -45,7 +45,7 @@ databases:
 ```
 
 5. Save and close the homestead.yaml file
-6. Open up your ```hosts``` file. On windows it's located at ```C:/Windows/System32/drivers/etc``` and on linux it's ```/etc/hosts```.
+6. Open up your ```hosts``` file. On windows it's located at ```C:\Windows\System32\drivers\etc``` and on Linux, it's ```/etc/hosts```.
 7. Add the following entry (or adjust it to whatever you've chosen in the previous steps):
 
 ```
@@ -63,7 +63,7 @@ vagrant up
 
 10. Run ```exit``` from within the machine to exit like you normally would
 
-11. Everytime you update the Homestead.yaml file, you'll have to "provision" it. Vagrant will reboot and read your new configuration entries and apply them accordingly. To do this you'll have the following command:
+11. Every time you update the Homestead.yaml file, you'll have to "provision" it. Vagrant will reboot and read your new configuration entries and apply them accordingly. To do this you'll have the following command:
 
 ```vagrant provision``` or ```vagrant reload```
 
@@ -77,7 +77,7 @@ Now that we've setup homestead it's important to understand what's going on whil
 2. The VM is running the server which is serving your application and is interpreting your code.
 3. The frontend assets are compiled on your local system and the compiled assets are synced to the VM.
 
-So with this is mind; you need to make sure you run all ```composer``` and ```php artisan``` commands in your VM and not on your local environment. All ```npm``` commands on the other hand do need to run on your local system.
+So with this is mind; you need to make sure you run all ```composer``` and ```php artisan``` commands in your VM and not on your local environment. All ```npm``` commands, on the other hand, do need to run on your local system.
 
 ### Setting up the CORE application
 
