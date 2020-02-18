@@ -57,7 +57,7 @@ databases:
 
 ```
 cd ~/Homestead
-vagrant up
+vagrant up (_On Windows run Command prompt or Powershell as Administrator._) 
 ```
 
 9. You can SSH into your machine by running ```vagrant ssh```
@@ -97,7 +97,7 @@ DB_DATABASE=core
 DB_USERNAME=homestead
 DB_PASSWORD=secret
 ```
-7. ```cd websites/CORE```
+7. ```cd websites/CORE-PoC```
 8. ```php artisan migrate```
 9. ```php artisan db:seed```
 10. ```php artisan key:generate```
