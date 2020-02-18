@@ -12,6 +12,7 @@ Laravel has written a great guide to setup Homestead on your machine, so head ov
 
 - Install [VirtualBox](https://www.virtualbox.org)
 - Install [Vagrant](https://www.vagrantup.com/downloads.html)
+- Install [NPM](https://www.npmjs.com/get-npm)
 - Run ```vagrant box add laravel/homestead```
 - ```git clone https://github.com/laravel/homestead.git ~/Homestead```
 - ```cd ~/Homestead```
