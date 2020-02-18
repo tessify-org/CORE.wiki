@@ -34,7 +34,7 @@ folders:
 ```
 sites:
     - map: core.test
-      to: /home/vagrant/websites/CORE/public
+      to: /home/vagrant/websites/CORE-PoC/public
 ```
 
 4. Next, we want to set up a database so homestead will automatically create it for us:
