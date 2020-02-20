@@ -21,8 +21,8 @@ Laravel has written a great guide to setup Homestead on your machine, so head ov
 
 ### Configuring homestead
 
-1. Open up your ```homestead.yaml``` file
-2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE PoC application. In my case that's ```D:\Code\Websites```, so my ```folders``` entry in the ```homestead.yaml``` file looks like this:
+1. Open up your ```Homestead.yaml``` file
+2. You want to map the ```/home/vagrant/websites``` directory to your local directory which contains the CORE PoC application. In my case that's ```D:\Code\Websites```, so my ```folders``` entry in the ```Homestead.yaml``` file looks like this:
 
 ```
 folders:
@@ -45,7 +45,7 @@ databases:
     - core
 ```
 
-5. Save and close the homestead.yaml file
+5. Save and close the ```Homestead.yaml``` file
 6. Open up your ```hosts``` file. On windows it's located at ```C:\Windows\System32\drivers\etc``` and on Linux, it's ```/etc/hosts```.
 7. Add the following entry (or adjust it to whatever you've chosen in the previous steps):
 
