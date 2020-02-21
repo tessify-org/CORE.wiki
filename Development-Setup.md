@@ -80,7 +80,7 @@ Now that we've setup homestead it's important to understand what's going on whil
 
 So with this is mind; you need to make sure you run all ```composer``` and ```php artisan``` commands in your VM and not on your local environment. All ```npm``` commands, on the other hand, do need to run on your local system.
 
-### Setting up the CORE application
+## Setting up the CORE application
 
 0. ```cd D:/Code/Websites``` *(Change to wherever you're storing the code)*
 1. ```git clone --recurse-submodules https://github.com/tessify-org/CORE-PoC.git CORE-PoC```
